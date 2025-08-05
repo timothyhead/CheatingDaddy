@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		2CEAEAD72E42145600D3B018 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2CEAEABF2E42145300D3B018 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CEAEAC62E42145300D3B018;
+			remoteInfo = CheatingDaddy;
+		};
+		2CEAEAE12E42145600D3B018 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2CEAEABF2E42145300D3B018 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CEAEAC62E42145300D3B018;
+			remoteInfo = CheatingDaddy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2CEAEAC72E42145300D3B018 /* CheatingDaddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CheatingDaddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CEAEAD62E42145600D3B018 /* CheatingDaddyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CheatingDaddyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CEAEAE02E42145600D3B018 /* CheatingDaddyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CheatingDaddyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2CEAEAC92E42145300D3B018 /* CheatingDaddy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CheatingDaddy;
+			sourceTree = "<group>";
+		};
+		2CEAEAD92E42145600D3B018 /* CheatingDaddyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CheatingDaddyTests;
+			sourceTree = "<group>";
+		};
+		2CEAEAE32E42145600D3B018 /* CheatingDaddyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CheatingDaddyUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2CEAEAC42E42145300D3B018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CEAEAD32E42145600D3B018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CEAEADD2E42145600D3B018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2CEAEABE2E42145300D3B018 = {
+			isa = PBXGroup;
+			children = (
+				2CEAEAC92E42145300D3B018 /* CheatingDaddy */,
+				2CEAEAD92E42145600D3B018 /* CheatingDaddyTests */,
+				2CEAEAE32E42145600D3B018 /* CheatingDaddyUITests */,
+				2CEAEAC82E42145300D3B018 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2CEAEAC82E42145300D3B018 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2CEAEAC72E42145300D3B018 /* CheatingDaddy.app */,
+				2CEAEAD62E42145600D3B018 /* CheatingDaddyTests.xctest */,
+				2CEAEAE02E42145600D3B018 /* CheatingDaddyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2CEAEAC62E42145300D3B018 /* CheatingDaddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CEAEAEA2E42145600D3B018 /* Build configuration list for PBXNativeTarget "CheatingDaddy" */;
+			buildPhases = (
+				2CEAEAC32E42145300D3B018 /* Sources */,
+				2CEAEAC42E42145300D3B018 /* Frameworks */,
+				2CEAEAC52E42145300D3B018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2CEAEAC92E42145300D3B018 /* CheatingDaddy */,
+			);
+			name = CheatingDaddy;
+			packageProductDependencies = (
+			);
+			productName = CheatingDaddy;
+			productReference = 2CEAEAC72E42145300D3B018 /* CheatingDaddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2CEAEAD52E42145600D3B018 /* CheatingDaddyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CEAEAED2E42145600D3B018 /* Build configuration list for PBXNativeTarget "CheatingDaddyTests" */;
+			buildPhases = (
+				2CEAEAD22E42145600D3B018 /* Sources */,
+				2CEAEAD32E42145600D3B018 /* Frameworks */,
+				2CEAEAD42E42145600D3B018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2CEAEAD82E42145600D3B018 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2CEAEAD92E42145600D3B018 /* CheatingDaddyTests */,
+			);
+			name = CheatingDaddyTests;
+			packageProductDependencies = (
+			);
+			productName = CheatingDaddyTests;
+			productReference = 2CEAEAD62E42145600D3B018 /* CheatingDaddyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2CEAEADF2E42145600D3B018 /* CheatingDaddyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CEAEAF02E42145600D3B018 /* Build configuration list for PBXNativeTarget "CheatingDaddyUITests" */;
+			buildPhases = (
+				2CEAEADC2E42145600D3B018 /* Sources */,
+				2CEAEADD2E42145600D3B018 /* Frameworks */,
+				2CEAEADE2E42145600D3B018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2CEAEAE22E42145600D3B018 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2CEAEAE32E42145600D3B018 /* CheatingDaddyUITests */,
+			);
+			name = CheatingDaddyUITests;
+			packageProductDependencies = (
+			);
+			productName = CheatingDaddyUITests;
+			productReference = 2CEAEAE02E42145600D3B018 /* CheatingDaddyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2CEAEABF2E42145300D3B018 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					2CEAEAC62E42145300D3B018 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					2CEAEAD52E42145600D3B018 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 2CEAEAC62E42145300D3B018;
+					};
+					2CEAEADF2E42145600D3B018 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 2CEAEAC62E42145300D3B018;
+					};
+				};
+			};
+			buildConfigurationList = 2CEAEAC22E42145300D3B018 /* Build configuration list for PBXProject "CheatingDaddy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2CEAEABE2E42145300D3B018;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2CEAEAC82E42145300D3B018 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2CEAEAC62E42145300D3B018 /* CheatingDaddy */,
+				2CEAEAD52E42145600D3B018 /* CheatingDaddyTests */,
+				2CEAEADF2E42145600D3B018 /* CheatingDaddyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2CEAEAC52E42145300D3B018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CEAEAD42E42145600D3B018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CEAEADE2E42145600D3B018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2CEAEAC32E42145300D3B018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CEAEAD22E42145600D3B018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CEAEADC2E42145600D3B018 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2CEAEAD82E42145600D3B018 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CEAEAC62E42145300D3B018 /* CheatingDaddy */;
+			targetProxy = 2CEAEAD72E42145600D3B018 /* PBXContainerItemProxy */;
+		};
+		2CEAEAE22E42145600D3B018 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CEAEAC62E42145300D3B018 /* CheatingDaddy */;
+			targetProxy = 2CEAEAE12E42145600D3B018 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2CEAEAE82E42145600D3B018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2CEAEAE92E42145600D3B018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2CEAEAEB2E42145600D3B018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.timothyhead.ToDo-s.CheatingDaddy";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2CEAEAEC2E42145600D3B018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.timothyhead.ToDo-s.CheatingDaddy";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2CEAEAEE2E42145600D3B018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.timothyhead.ToDo-s.CheatingDaddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CheatingDaddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CheatingDaddy";
+			};
+			name = Debug;
+		};
+		2CEAEAEF2E42145600D3B018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.timothyhead.ToDo-s.CheatingDaddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CheatingDaddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CheatingDaddy";
+			};
+			name = Release;
+		};
+		2CEAEAF12E42145600D3B018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.timothyhead.ToDo-s.CheatingDaddyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CheatingDaddy;
+			};
+			name = Debug;
+		};
+		2CEAEAF22E42145600D3B018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4A7MNXWJ5T;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.timothyhead.ToDo-s.CheatingDaddyUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CheatingDaddy;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CEAEAC22E42145300D3B018 /* Build configuration list for PBXProject "CheatingDaddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CEAEAE82E42145600D3B018 /* Debug */,
+				2CEAEAE92E42145600D3B018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CEAEAEA2E42145600D3B018 /* Build configuration list for PBXNativeTarget "CheatingDaddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CEAEAEB2E42145600D3B018 /* Debug */,
+				2CEAEAEC2E42145600D3B018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CEAEAED2E42145600D3B018 /* Build configuration list for PBXNativeTarget "CheatingDaddyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CEAEAEE2E42145600D3B018 /* Debug */,
+				2CEAEAEF2E42145600D3B018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CEAEAF02E42145600D3B018 /* Build configuration list for PBXNativeTarget "CheatingDaddyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CEAEAF12E42145600D3B018 /* Debug */,
+				2CEAEAF22E42145600D3B018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2CEAEABF2E42145300D3B018 /* Project object */;
+}
